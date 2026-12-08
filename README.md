@@ -2,7 +2,7 @@
 
 Search recent FDA food and drug recalls and NHTSA vehicle recalls by make, model and year: what is wrong, how serious it is and what to do next.
 
-- Live: https://recall-tracker-usa.pages.dev/  (Cloudflare Pages project `recall-tracker-usa`, account c52d4a99df796c54e477605f02dbfcf8)
+- Live: https://recalltrackerusa.com/  (Cloudflare Pages project `recall-tracker-usa`, account c52d4a99df796c54e477605f02dbfcf8)
 - Owner: DRV Staffing LLC (Daniel Vahab). Cost: $0 (GitHub Actions free minutes + Cloudflare Pages free tier).
 - Updates: GitHub Actions workflow `.github/workflows/update.yml`, daily, plus a manual **Run workflow** button (Actions tab). It refreshes the data, rebuilds and redeploys. Nothing depends on any personal computer or assistant.
 

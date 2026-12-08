@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://recall-tracker-usa.pages.dev/sitemap.xml
+Sitemap: https://recalltrackerusa.com/sitemap.xml
