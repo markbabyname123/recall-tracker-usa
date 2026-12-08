@@ -1,0 +1,45 @@
+{
+  "publisher": "DRV Staffing LLC",
+  "contact_email": "daniel@drvstaffing.com",
+  "adsense_client": "ca-pub-XXXXXXXXXXXXXXXX",
+  "adsense_slots": {
+    "top": "",
+    "mid": "",
+    "bottom": ""
+  },
+  "legal_date": "2026-12-08",
+  "name": "Recall Tracker USA",
+  "slug": "recall-tracker-usa",
+  "site_url": "https://recall-tracker-usa.pages.dev",
+  "ga4_id": "G-GWN2S83C1T",
+  "indexnow_key": "d450d9ae7aaef70390e8729206e5cddc",
+  "description": "Search recent FDA food and drug recalls and NHTSA vehicle recalls by make, model and year: what is wrong, how serious it is and what to do next.",
+  "og_tagline": "Recent FDA food and drug recalls and NHTSA vehicle recalls, searchable",
+  "theme_color": "#b91c1c",
+  "favicon_text": "R",
+  "jsonld_type": "Dataset",
+  "changefreq": "daily",
+  "about_paras": [
+    "Recall Tracker USA puts the latest official U.S. recalls in one searchable place: the 180 most recent FDA food and drug enforcement reports, and NHTSA safety recalls for 30 popular vehicle model-years.",
+    "Search by product, brand, company or hazard, filter by severity, or pick a make, model and year. Every listing explains what is wrong, how serious the FDA class is and what to do next.",
+    "Vehicle coverage is limited for now to 30 popular model-years. Coverage of every make and model across the last 30 model years is a planned upgrade. For any other vehicle, use the official NHTSA VIN lookup."
+  ],
+  "sources": [
+    {
+      "name": "openFDA food and drug enforcement reports",
+      "url": "https://open.fda.gov/apis/food/enforcement/",
+      "note": "U.S. Food and Drug Administration (public domain, CC0)"
+    },
+    {
+      "name": "NHTSA recalls API",
+      "url": "https://www.nhtsa.gov/nhtsa-datasets-and-apis",
+      "note": "National Highway Traffic Safety Administration"
+    }
+  ],
+  "update_note": "The recall lists refresh automatically every day.",
+  "disclaimer": "This tracker is an information aid, not medical or legal advice. Recall status can change after retrieval; confirm any match with the FDA or NHTSA.",
+  "footer_note": "Data: FDA (openFDA) and NHTSA. Not medical or legal advice.",
+  "privacy_thirdparty": "All recall data is fetched by our build server and stored in the page, so your searches stay in your browser.",
+  "dataset_license": "https://open.fda.gov/license/",
+  "data_date": "2026-12-08"
+}
